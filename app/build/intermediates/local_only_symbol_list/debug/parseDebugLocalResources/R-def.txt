@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string auto_wallpaper
+string change_interval
+string change_now
+string current_wallpaper
+string enable_auto_wallpaper
+string error_changing_wallpaper
+string folder_selected
+string images_found
+string no_folder_selected
+string no_images_found
+string select_folder
+string select_folder_first
+string wallpaper_changed
+style Theme.AutoWallpaperMe
+xml backup_rules
+xml data_extraction_rules
